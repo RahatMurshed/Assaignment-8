@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "image": "https://i.ibb.co.com/9msrtHFq/Spotify-logo-without-text-svg.png",
+    "title": "Spotify",
+    "companyName": "Spotify Ltd.",
+    "description": "Spotify is a leading music streaming platform that gives users access to millions of songs, podcasts, and playlists. It offers personalized recommendations, offline listening, and curated playlists. Spotify is used globally by music lovers to discover, share, and enjoy music anytime, anywhere.",
+    "size": 150,
+    "reviews": 12000,
+    "ratingAvg": 4.7,
+    "downloads": "500M",
+    "ratings": [
+      { "name": "1 star", "count": 1200 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 2500 },
+      { "name": "4 star", "count": 3000 },
+      { "name": "5 star", "count": 4000 }
+    ]
+  },
+  {
+    "id": 2,
+    "image": "https://i.ibb.co.com/N2BYbhCH/images-removebg-preview.png",
+    "title": "Instagram",
+    "companyName": "Meta",
+    "description": "Instagram is a globally popular social media platform for sharing photos, videos, and Stories. Users can follow friends, celebrities, and brands, use filters, and explore content via the Discover tab. It is widely used for social networking, marketing, and personal expression.",
+    "size": 200,
+    "reviews": 15000,
+    "ratingAvg": 4.6,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 1500 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 3000 },
+      { "name": "4 star", "count": 4000 },
+      { "name": "5 star", "count": 5600 }
+    ]
+  },
+  {
+    "id": 3,
+    "image": "https://i.ibb.co.com/8DFxj56C/Whats-App-svg.webp",
+    "title": "WhatsApp",
+    "companyName": "Meta",
+    "description": "WhatsApp is a widely used messaging application that allows users to send text messages, voice messages, make voice and video calls, and share images and documents securely. It supports group chats, end-to-end encryption, and is used globally for both personal and business communication.",
+    "size": 120,
+    "reviews": 18000,
+    "ratingAvg": 4.8,
+    "downloads": "2B",
+    "ratings": [
+      { "name": "1 star", "count": 1000 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 2500 },
+      { "name": "4 star", "count": 5000 },
+      { "name": "5 star", "count": 8800 }
+    ]
+  },
+  {
+    "id": 4,
+    "image": "https://i.ibb.co.com/YBgB0WW2/netflix-mobile-application-logo-free-png.webp",
+    "title": "Netflix",
+    "companyName": "Netflix Inc.",
+    "description": "Netflix is a popular video streaming platform offering a wide variety of movies, TV shows, documentaries, and original content. It allows users to stream content on multiple devices, create profiles, download shows for offline viewing, and enjoy personalized recommendations.",
+    "size": 250,
+    "reviews": 14000,
+    "ratingAvg": 4.7,
+    "downloads": "600M",
+    "ratings": [
+      { "name": "1 star", "count": 800 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 3000 },
+      { "name": "4 star", "count": 4000 },
+      { "name": "5 star", "count": 5300 }
+    ]
+  },
+  {
+    "id": 5,
+    "image": "https://i.ibb.co.com/PGTHPBK1/1707222563twitter-logo-png.png",
+    "title": "X",
+    "companyName": "X Corp.",
+    "description": "X is a social networking platform where users can post and interact with short messages called tweets. It is used for news, social commentary, and connecting with public figures. X supports multimedia content, hashtags, trending topics, and real-time conversations.",
+    "size": 180,
+    "reviews": 13000,
+    "ratingAvg": 4.5,
+    "downloads": "450M",
+    "ratings": [
+      { "name": "1 star", "count": 900 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 2500 },
+      { "name": "4 star", "count": 4000 },
+      { "name": "5 star", "count": 3900 }
+    ]
+  },
+  {
+    "id": 6,
+    "image": "https://i.ibb.co.com/k6ghYgwz/tiktok-icon-free-png-1.webp",
+    "title": "TikTok",
+    "companyName": "ByteDance",
+    "description": "TikTok is a leading short-form video platform where users can create, share, and discover short videos with music, effects, and filters. It is widely used for entertainment, marketing, and viral content creation, offering personalized video feeds via AI recommendations.",
+    "size": 200,
+    "reviews": 16000,
+    "ratingAvg": 4.6,
+    "downloads": "1.5B",
+    "ratings": [
+      { "name": "1 star", "count": 1200 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 3000 },
+      { "name": "4 star", "count": 5000 },
+      { "name": "5 star", "count": 5000 }
+    ]
+  },
+  {
+    "id": 7,
+    "image": "https://i.ibb.co.com/PZnyBW31/avhzrejpg-removebg-preview.png",
+    "title": "Snapchat",
+    "companyName": "Snap Inc.",
+    "description": "Snapchat is a multimedia messaging app popular for sending ephemeral photos and videos. It offers Stories, Discover content, AR lenses, and filters. Snapchat is widely used among younger audiences for casual social interactions, creative expression, and instant communication.",
+    "size": 170,
+    "reviews": 11000,
+    "ratingAvg": 4.4,
+    "downloads": "500M",
+    "ratings": [
+      { "name": "1 star", "count": 800 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 2500 },
+      { "name": "4 star", "count": 3200 },
+      { "name": "5 star", "count": 3900 }
+    ]
+  },
+  {
+    "id": 8,
+    "image": "https://i.ibb.co.com/dwNqJFWf/zoom-meeting-icon-free-png.webp",
+    "title": "Zoom",
+    "companyName": "Zoom Video Communications",
+    "description": "Zoom is a widely used video conferencing and online meeting platform. It allows users to host virtual meetings, webinars, and conference calls with features like screen sharing, recording, breakout rooms, and chat. Zoom has become essential for business communication, online education, and remote collaboration.",
+    "size": 210,
+    "reviews": 14000,
+    "ratingAvg": 4.6,
+    "downloads": "300M",
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 2500 },
+      { "name": "4 star", "count": 5000 },
+      { "name": "5 star", "count": 5400 }
+    ]
+  }
+]
