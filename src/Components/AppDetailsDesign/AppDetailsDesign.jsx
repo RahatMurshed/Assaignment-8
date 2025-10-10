@@ -5,13 +5,13 @@ import { MdRateReview } from "react-icons/md";
 import RatingChart from '../RatingChart/RatingChart';
 import { toast } from 'react-toastify';
 import Installation from '../../Pages/Installation/Installation';
-import { useNavigate } from 'react-router';
+
 
 
 
 
 const AppDetailsDesign = ({ app }) => {
-  const navigate = useNavigate();
+ 
   const { title, ratingAvg, image, downloads,description, reviews, size, companyName, ratings } = app;
   console.log(app);
   const [install, setInstall] = useState(false)
@@ -27,7 +27,7 @@ const AppDetailsDesign = ({ app }) => {
     
   };
 
-  navigate("/installation",{state: installedApp});
+
 
   
   return (
