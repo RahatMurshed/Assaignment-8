@@ -1,26 +1,34 @@
-import React, { useEffect, useState } from 'react';
+import React, { useState } from 'react';
 import { FaDownload } from "react-icons/fa";
 import { FaStar } from "react-icons/fa";
 import { MdRateReview } from "react-icons/md";
 import RatingChart from '../RatingChart/RatingChart';
 import { toast } from 'react-toastify';
+import Installation from '../../Pages/Installation/Installation';
+import { useNavigate } from 'react-router';
 
 
 
 
 const AppDetailsDesign = ({ app }) => {
+  const navigate = useNavigate();
   const { title, ratingAvg, image, downloads,description, reviews, size, companyName, ratings } = app;
   console.log(app);
   const [install, setInstall] = useState(false)
   const [isDisabled, setIsDisabled] = useState(false);
+  const [installedApp, setInstalledApp] = useState([]);
 
 
   const handleInstallBtn = ()=>{
     setInstall(true);
     setIsDisabled(true);
-     toast(`${title} is installed successfully`)
- 
-  }
+    setInstalledApp([...installedApp,app])
+     toast(`${title} is installed successfully`);
+    
+  };
+
+  navigate("/installation",{state: installedApp});
+
   
   return (
     <div className='max-w-[93.75rem]  mx-auto my-12 p-4'>
@@ -73,6 +81,7 @@ const AppDetailsDesign = ({ app }) => {
           <h1 className='font-semibold text-4xl mb-5'>Description</h1>
           <p className='text-xl font-600 text-gray-600'>{description}</p>
         </div>
+
       
     </div>
   );
