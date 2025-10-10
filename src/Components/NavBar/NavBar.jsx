@@ -1,7 +1,8 @@
 import React from 'react';
 import logo from "../../assets/logo.png"
-import { NavLink } from 'react-router';
+import { Link, NavLink } from 'react-router';
 import "../../App.css"
+import { FaGithub } from "react-icons/fa";
 
 const NavBar = () => {
     return (
@@ -49,12 +50,14 @@ const NavBar = () => {
           </ul>
         </div>
 
-        
-        <a className="btn btn-ghost normal-case text-xl font-semibold">
+        <Link to = "/">
+        <a  className="btn btn-ghost normal-case text-xl font-semibold">
             <img className='w-8' src={logo} alt="" />
           <span className="text-[#4F46E5]">HERO.</span>
           <span className="text-[#8B5CF6]">IO</span>
         </a>
+        </Link>
+        
       </div>
 
       
@@ -76,9 +79,13 @@ const NavBar = () => {
 
       
       <div className="navbar-end">
-        <a className="btn border-none text-white bg-gradient-to-r from-[#7C3AED] to-[#4F46E5] hover:opacity-90">
+        <Link to = "https://github.com/RahatMurshed" target='_blank'>
+         <a className="btn border-none text-white bg-gradient-to-r from-[#7C3AED] to-[#4F46E5] hover:opacity-90">
+          <span><FaGithub /></span>
           Contribute
         </a>
+        </Link>
+       
       </div>
     </div>
     

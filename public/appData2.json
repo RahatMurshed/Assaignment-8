@@ -1,0 +1,368 @@
+
+[
+  {
+    "id": 1,
+    "image": "https://i.ibb.co.com/9msrtHFq/Spotify-logo-without-text-svg.png",
+    "title": "Spotify",
+    "companyName": "Spotify Ltd.",
+    "description": "Spotify Ltd.",
+"description": "Spotify is the world's leading music streaming service designed to bring music lovers closer to the sounds they care about. Built for seamless discovery and effortless listening, Spotify gives you instant access to millions of tracks, expertly curated playlists, and thousands of podcasts across every genre and language. Whether you're searching for the latest chart-topping singles, deep-dive thematic playlists, emerging indie artists, or long-form spoken-word content, Spotify's powerful recommendation engine learns your tastes and serves up a personalized daily soundtrack. The app combines intelligent algorithmic suggestions with human curation — editorial playlists, mood-based mixes, and artist-driven selections that help you find new favorites and rediscover long-lost gems.Designed for both casual listeners and audiophiles, Spotify offers flexible listening modes including on-demand playback, offline downloads for when you're offline or conserving data, and cross-device syncing so your playlists, liked songs, and listening history follow you across phone, tablet, desktop, and web. Seamless integrations with smart speakers, car systems, and gaming consoles let you take control of sound in any environment. Social sharing features make it simple to follow friends, exchange playlists, and see what others are listening to in real-time, while collaborative playlists let groups build the perfect party mix together.For creators and podcasters, Spotify provides tools to publish, promote, and grow audiences worldwide. Artists can share episodes, release tracks, and access analytics to understand listener engagement, while podcast creators benefit from distribution to an engaged global audience. Spotify also supports high-quality streaming and flexible subscription tiers — including a generous free ad-supported tier and premium plans that remove ads, enable offline listening, and unlock higher audio quality.Security, performance, and accessibility are central to the Spotify experience: the app is optimized for fast startup and low battery use, with accessibility features to ensure everyone can enjoy music. Frequent feature updates introduce better discovery tools, improved playlist management, and richer podcast experiences. Whether you want background ambience to focus, curated workout mixes, or a deep-dive into music history, Spotify is engineered to be intuitive, reliable, and delightfully musical. Start listening today and let Spotify soundtrack your life with expertly organized content and personalized recommendations that get smarter every day.",
+    "size": 150,
+    "reviews": 12000000,
+    "ratingAvg": 4.7,
+    "downloads": "500M",
+    "ratings": [
+      { "name": "1 star", "count": 1200000 },
+      { "name": "2 star", "count": 800000 },
+      { "name": "3 star", "count": 2500000 },
+      { "name": "4 star", "count": 3000000 },
+      { "name": "5 star", "count": 4000000 }
+    ]
+  },
+  {
+    "id": 2,
+    "image": "https://i.ibb.co.com/8DFxj56C/Whats-App-svg.webp",
+    "title": "WhatsApp",
+    "companyName": "Meta Platforms, Inc.",
+"description": "WhatsApp is a fast, reliable, and secure messaging platform used by billions of people worldwide to stay connected with friends, family, and colleagues. Built around simplicity and privacy, WhatsApp offers end-to-end encrypted messaging, voice and video calls, and rich media sharing — all within a compact, easy-to-use interface. Send text messages, voice recordings, photos, videos, documents, contacts, and live locations with a single tap; create groups for family, work, or hobbies; or use Broadcast lists to reach many people at once without losing personal touch.WhatsApp's calling features make staying in touch feel natural: HD voice calls and group video calls keep conversations fluid and personal, while group voice channels enable spontaneous discussions. With its emphasis on security, WhatsApp implements strong encryption across all conversations and calls to protect your privacy. The app also supports verified business profiles so users can interact with trusted organizations, make purchases, and receive updates from services like airlines, banks, and retailers.Designed for global use, WhatsApp works across mobile networks and Wi-Fi, intelligently optimizing for low bandwidth situations and preserving message reliability. The intuitive user interface supports message search, starred messages for quick access, and message reactions to express yourself without typing. For those who prefer privacy, features such as disappearing messages and view-once media help control the lifespan of shared content.WhatsApp is continually innovating to make communication effortless: multi-device support allows you to use your account on additional devices without being tied to your phone, while backups to cloud services keep your chat history safe. Whether you're coordinating plans with friends, collaborating with teammates, or simply sending a quick hello, WhatsApp is engineered to be fast, secure, and uncomplicated — making meaningful connections easier than ever.",
+    "size": 120,
+    "reviews": 18000000,
+    "ratingAvg": 4.8,
+    "downloads": "2B",
+    "ratings": [
+      { "name": "1 star", "count": 1000000 },
+      { "name": "2 star", "count": 700000 },
+      { "name": "3 star", "count": 2500000 },
+      { "name": "4 star", "count": 5000000 },
+      { "name": "5 star", "count": 8800000 }
+    ]
+  },
+  {
+    "id": 3,
+    "image": "https://i.ibb.co.com/YBgB0WW2/netflix-mobile-application-logo-free-png.webp",
+    "title": "Netflix",
+    "companyName": "Netflix, Inc.",
+    "description": "Netflix is the world's premier streaming entertainment service, offering a vast and ever-growing library of movies, TV shows, documentaries, and exclusive originals produced by award-winning creators. Tailored to deliver premium viewing experiences, Netflix combines sophisticated recommendation technology with a rich slate of content so every subscriber can discover something they'll love — from blockbuster films to critically acclaimed series, indie gems, and binge-worthy originals created for every mood and interest.The Netflix app delivers a smooth and immersive interface that makes browsing effortless: curated lists, personalized rows, and thematic collections surface new releases and timeless favorites tailored to your watch history. Download titles for offline viewing to enjoy on flights or commutes, create multiple profiles for family members, and use parental controls to manage what younger viewers can access. Adaptive streaming ensures high-quality playback across varying network conditions while minimizing buffering, and picture-in-picture support lets you keep watching while using other apps.Netflix Originals remain the heart of the service, showcasing innovative storytelling and global perspectives — and the platform continually invests in diverse voices to bring fresh stories to audiences worldwide. From intimate documentaries to large-scale dramas and globally resonant series, Netflix's content offers something for every viewer. The app also supports multiple languages and subtitles to make content accessible to a global audience.Backed by a commitment to performance and reliability, Netflix optimizes playback across devices including smart TVs, game consoles, mobile devices, and web browsers. The platform enables easy content discovery, smart downloads, and robust account management so you can share and enjoy responsibly. Whether you're relaxing with a feel-good movie, exploring a new documentary, or launching into a serialized drama, Netflix is engineered to deliver cinematic entertainment anytime, anywhere — simple, intuitive, and consistently delightful.",
+    "size": 250,
+    "reviews": 14000000,
+    "ratingAvg": 4.7,
+    "downloads": "600M",
+    "ratings": [
+      { "name": "1 star", "count": 800000 },
+      { "name": "2 star", "count": 900000 },
+      { "name": "3 star", "count": 3000000 },
+      { "name": "4 star", "count": 4000000 },
+      { "name": "5 star", "count": 5300000 }
+    ]
+  },
+  {
+    "id": 4,
+    "image": "https://i.ibb.co.com/N2BYbhCH/images-removebg-preview.png",
+    "title": "Instagram",
+    "companyName": "Meta Platforms, Inc.",
+"description": "Instagram is a visually focused social platform built to inspire creativity and foster meaningful connections through photos, short-form videos, and Stories. Designed with creators and communities in mind, Instagram offers a polished experience for sharing life's moments, discovering trends, and amplifying your voice to a global audience. Use the camera to capture high-quality photos and videos, apply intuitive editing tools and filters, and publish to your feed or ephemeral Stories to engage followers instantly.The platform's Reels feature enables short-form video creation with music, effects, and editing tools that make it simple to produce viral-ready content. Explore trending audio and creative tools to express yourself, or dive into Instagram's Discover tab to find new creators, topical content, and personalized recommendations. Instagram also offers robust tools for businesses and creators: profile insights, promoted posts, shopping tags, and direct messaging for customer engagement. Creator tools include analytics, monetization options, and partnership features that help build sustainable careers on the platform.Privacy and control are integral: account settings let you manage who sees your posts, control comments, and moderate interactions. Story highlights let you preserve favorite moments, while close friends lists let you share more privately. In addition, Instagram supports native shopping experiences enabling brands to showcase products, tag items in posts, and streamline checkout experiences for users.Optimized for performance, Instagram brings fast, immersive browsing, smooth media playback, and consistent discovery across devices. Whether you're an aspiring photographer, a small business promoting products, or someone keeping up with friends and culture, Instagram combines elegant design with powerful tools — helping you create beautiful content, grow your audience, and connect with the world in meaningful ways.",
+    "size": 200,
+    "reviews": 15000000,
+    "ratingAvg": 4.6,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 1500000 },
+      { "name": "2 star", "count": 900000 },
+      { "name": "3 star", "count": 3000000 },
+      { "name": "4 star", "count": 4000000 },
+      { "name": "5 star", "count": 5600000 }
+    ]
+  },
+  {
+    "id": 5,
+    "image": "https://i.ibb.co.com/PGTHPBK1/1707222563twitter-logo-png.png",
+    "title": "Twitter",
+    "companyName": "X Corp.",
+    "description": "Twitter is a real-time social conversation platform that connects people, organizations, and communities around the world through short-form posts, media, and trending discussions. Engineered for immediacy, the app surfaces breaking news, public commentary, and popular culture through a fast-moving feed that highlights what's happening right now. Tweet text, photos, videos, and links, or join conversations with replies, retweets, and quote tweets to amplify ideas and perspectives.Twitter's discovery features organize conversations by relevance, trends, and interests, enabling users to follow public figures, niche communities, and breaking events with ease. Lists and topics help curate personalized streams of content, and saved searches let you return to important conversations later. The platform supports threaded discussions to maintain context and continuity, while bookmarking and pinned tweets allow you to save content for future reference.For businesses, journalists, and creators, Twitter offers tools to reach audiences instantly, run promoted campaigns, and engage with followers in real time. Verified accounts and quality controls help maintain authenticity, while moderation tools offer reporting and safety options to reduce abusive content. The app also supports multimedia enhancements like live video streaming, embedded polls, and rich media cards to create engaging posts that stand out in the timeline.Performance and accessibility are central: Twitter is optimized for fast load times and low-bandwidth environments, making it accessible around the globe. Whether you're following global events, promoting a product, or sharing quick updates with friends, Twitter's lightweight, immediate format keeps you connected to the world's most dynamic conversations.",
+    "size": 180,
+    "reviews": 13000000,
+    "ratingAvg": 4.5,
+    "downloads": "450M",
+    "ratings": [
+      { "name": "1 star", "count": 900000 },
+      { "name": "2 star", "count": 700000 },
+      { "name": "3 star", "count": 2500000 },
+      { "name": "4 star", "count": 4000000 },
+      { "name": "5 star", "count": 3900000 }
+    ]
+  },
+  
+  {
+    "id": 6,
+    "image": "https://i.ibb.co.com/k6ghYgwz/tiktok-icon-free-png-1.webp",
+    "title": "TikTok",
+    "companyName": "ByteDance",
+    "description": "TikTok is the world’s leading destination for short-form video creation and discovery, redefining how millions of people express themselves and connect through creativity. Developed by ByteDance, TikTok empowers users to share authentic, entertaining, and inspiring moments through engaging video content enhanced with music, effects, and filters. Whether it’s dance challenges, comedy sketches, educational clips, or viral trends, TikTok offers something for everyone. Its powerful recommendation engine, powered by AI, personalizes each user’s For You feed to show videos that match individual interests, ensuring every swipe feels relevant and exciting. With easy-to-use tools like video trimming, speed control, beauty filters, and AR effects, anyone can become a creator in seconds — no editing experience required. TikTok also fosters community through duet and stitch features, allowing users to collaborate or respond creatively to others’ content. The platform supports a diverse ecosystem of creators, brands, and influencers, making it a hub for both entertainment and business growth. Live streaming lets users engage directly with audiences, while TikTok Shop and brand campaigns open opportunities for monetization and e-commerce. With billions of downloads and a global reach across more than 150 countries, TikTok has become more than an app — it’s a cultural phenomenon driving trends in music, fashion, and social media. It’s where new voices are discovered, movements are born, and creativity thrives. Whether you want to learn, laugh, or be inspired, TikTok is your gateway to the pulse of modern culture — powered by imagination, fueled by community, and designed for everyone who dares to express themselves in 15 seconds or less.",
+    "size": 200,
+    "reviews": 16000000,
+    "ratingAvg": 4.6,
+    "downloads": "1.5B",
+    "ratings": [
+      { "name": "1 star", "count": 1200000 },
+      { "name": "2 star", "count": 800000 },
+      { "name": "3 star", "count": 3000000 },
+      { "name": "4 star", "count": 5000000 },
+      { "name": "5 star", "count": 5000000 }
+    ]
+  },
+  {
+    "id": 7,
+    "image": "https://i.ibb.co.com/PZnyBW31/avhzrejpg-removebg-preview.png",
+    "title": "Snapchat",
+    "companyName": "Snap Inc.",
+    "description": "Snapchat is a multimedia messaging and social platform that lets users communicate in the moment, with fun and spontaneity. Created by Snap Inc., Snapchat reimagined digital communication with disappearing Snaps — photos and videos that vanish after being viewed, making sharing feel natural and real. The app’s camera is central to the experience, encouraging creativity through augmented reality filters, lenses, Bitmojis, and visual effects that transform every moment into something unique. Snapchat’s Stories feature allows users to share daily experiences that friends can view for 24 hours, while Spotlight showcases viral short videos from creators around the world. The platform’s chat functionality supports text, audio, and video calls, with privacy-focused tools like screenshot alerts and message expiration. Beyond communication, Snapchat has evolved into a major AR and content hub. Its Discover section offers news, entertainment, and lifestyle content from leading publishers and creators. The Snap Map lets users see where friends are and explore local events in real-time. Businesses leverage Snapchat’s advertising tools to reach younger audiences through immersive AR experiences and branded filters. With over 500 million monthly active users, Snapchat continues to shape how Gen Z and Millennials communicate visually. It’s not just an app; it’s a camera company focused on connecting people through creative self-expression and augmented reality innovation. Whether you’re sharing your daily life, exploring viral trends, or connecting with friends, Snapchat makes communication more authentic, playful, and human.",
+    "size": 170,
+    "reviews": 11000000,
+    "ratingAvg": 4.4,
+    "downloads": "500M",
+    "ratings": [
+      { "name": "1 star", "count": 800000 },
+      { "name": "2 star", "count": 600000 },
+      { "name": "3 star", "count": 2500000 },
+      { "name": "4 star", "count": 3200000 },
+      { "name": "5 star", "count": 3900000 }
+    ]
+  },
+  {
+    "id": 8,
+    "image": "https://i.ibb.co.com/dwNqJFWf/zoom-meeting-icon-free-png.webp",
+    "title": "Zoom",
+    "companyName": "Zoom Video Communications",
+    "description": "Zoom is the world’s most trusted video communications platform for seamless meetings, webinars, and collaboration. Built for individuals, teams, and enterprises, Zoom combines simplicity, reliability, and scalability to bring people together anytime, anywhere. From remote work to online education and virtual events, Zoom enables millions of users daily to connect face-to-face through high-quality video and audio conferencing. The platform supports screen sharing, file sharing, virtual backgrounds, and recording, providing all the essential tools to collaborate effectively. Its intuitive interface makes joining a meeting as easy as clicking a link — no technical expertise required. Zoom’s breakout rooms, polling, and whiteboard features foster interactive participation, while its end-to-end encryption ensures every conversation stays secure. The Zoom Chat and Phone integrations create an all-in-one communication hub, allowing teams to message, call, and collaborate without switching apps. Educators and trainers use Zoom for online classes, workshops, and large-scale webinars with thousands of attendees. Businesses rely on its scalability and reliability for everything from small team huddles to company-wide conferences. Zoom also integrates with major productivity tools like Slack, Google Workspace, and Microsoft Teams. With flexible pricing and a free plan offering robust features, Zoom has become an essential part of digital life — bridging distance and connecting humanity. Whether for work, learning, or family gatherings, Zoom turns virtual interactions into meaningful human connections, making communication effortless and enjoyable for everyone.",
+    "size": 210,
+    "reviews": 14000000,
+    "ratingAvg": 4.6,
+    "downloads": "300M",
+    "ratings": [
+      { "name": "1 star", "count": 600000 },
+      { "name": "2 star", "count": 500000 },
+      { "name": "3 star", "count": 2500000 },
+      { "name": "4 star", "count": 5000000 },
+      { "name": "5 star", "count": 5400000 }
+    ]
+  },
+  {
+    "id": 9,
+    "image": "https://i.ibb.co.com/9mM12Q68/57-571935-linkedin-icon-vector-png-linkedin-circle-logo-transparent-removebg-preview.png",
+    "title": "LinkedIn",
+    "companyName": "Microsoft",
+    "description": "LinkedIn is the world's largest professional networking platform, designed to help you build your career, connect with professionals, and discover new opportunities. Owned by Microsoft, LinkedIn bridges the gap between individuals and organizations across industries. Users can create detailed professional profiles showcasing their experience, education, and achievements, turning their online presence into a powerful personal brand. Whether you're a job seeker, recruiter, entrepreneur, or thought leader, LinkedIn provides tools to grow your network, share insights, and stay informed about industry trends. The platform features job listings, company pages, learning courses, and a feed filled with professional discussions and articles. Recruiters use LinkedIn to find top talent, while businesses use it to strengthen employer branding and generate leads. LinkedIn Learning offers thousands of expert-led courses across tech, business, and creative fields to help members upskill and stay competitive. The messaging system supports professional conversations, and users can follow thought leaders to gain inspiration and insights. With over 900 million members worldwide, LinkedIn is a global hub for career growth, professional identity, and business development. Its clean interface, AI-driven job recommendations, and powerful analytics make it an indispensable tool for professionals. Whether you’re advancing your career, hiring talent, or staying updated in your field, LinkedIn helps you make connections that matter and empowers you to shape your professional journey.",
+    "size": 180,
+    "reviews": 9000000,
+    "ratingAvg": 4.5,
+    "downloads": "100M",
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 200000 },
+      { "name": "3 star", "count": 1500000 },
+      { "name": "4 star", "count": 3000000 },
+      { "name": "5 star", "count": 4200000 }
+    ]
+  },
+  {
+    "id": 10,
+    "image": "https://i.ibb.co.com/xqSV6sHS/281-2810396-slack-slack-new-logo-png-transparent-png-removebg-preview.png",
+    "title": "Slack",
+    "companyName": "Slack Technologies / Salesforce",
+    "description": "Slack is the modern team communication and collaboration platform built for the way people work today. Designed by Slack Technologies, now part of Salesforce, it transforms how organizations communicate by replacing endless email threads with fast, organized, and searchable chat channels. Teams use Slack to share ideas, files, and updates instantly, keeping everyone aligned whether working in-office or remotely. Channels can be created for projects, departments, or specific topics, ensuring conversations stay focused. Direct messages enable private communication, while integrations with tools like Google Drive, Asana, Jira, and Zoom make workflows seamless. Slack's interface combines simplicity with power — threaded messages, reactions, mentions, and pinned posts help teams stay productive. The platform's robust API and automation features allow developers to build custom bots and integrations. Businesses rely on Slack's enterprise-grade security, SSO, and compliance features to protect sensitive data. Beyond productivity, Slack fosters company culture with custom emojis, status updates, and community-building channels. It's used by startups and Fortune 500 companies alike to enhance collaboration, speed up decisions, and make communication more human. Whether coordinating projects, brainstorming ideas, or celebrating wins, Slack brings teams together in one virtual workspace. With over 50 million downloads and millions of active users daily, Slack has become the backbone of digital teamwork — efficient, connected, and enjoyable.",
+    "size": 190,
+    "reviews": 8000000,
+    "ratingAvg": 4.4,
+    "downloads": "50M",
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 150000 },
+      { "name": "3 star", "count": 1000000 },
+      { "name": "4 star", "count": 2500000 },
+      { "name": "5 star", "count": 4150000 }
+    ]
+  },
+  
+    
+ {
+  "id": 11,
+  "image": "https://i.ibb.co.com/Q3rRZ0Gz/avexfpwbx-removebg-preview.png",
+  "title": "Microsoft Office",
+  "companyName": "Microsoft Corporation",
+  "description": "Microsoft Office is a comprehensive productivity suite that has become an essential tool for millions of users across the globe, including students, educators, professionals, and enterprises. With its wide range of applications such as Word, Excel, PowerPoint, Outlook, Access, and OneNote, Microsoft Office enables users to efficiently create documents, manage data, craft presentations, handle emails, and organize information seamlessly. Word allows users to write, format, and edit text-based documents with a plethora of templates, styles, and advanced tools for spell checking, grammar suggestions, and collaborative editing. Excel is a powerful spreadsheet application that facilitates complex calculations, data analysis, chart creation, and data visualization, supporting functions, pivot tables, and integration with external data sources. PowerPoint empowers users to design impactful presentations with professional-grade templates, animations, transitions, multimedia integration, and slide collaboration features. Outlook acts as a robust email and calendar management system, streamlining communication, scheduling, and task management. OneNote provides a digital notebook environment for note-taking, idea organization, and cross-device synchronization, while Access offers database management capabilities for structured data storage, query, and reporting. Microsoft Office also integrates seamlessly with Microsoft OneDrive, allowing users to store files securely in the cloud, access them from any device, and collaborate with team members in real time. The suite is constantly updated with new features, security improvements, and AI-powered enhancements that improve productivity, accessibility, and workflow efficiency. Through Office 365 subscriptions or standalone licenses, users can customize their usage according to their needs, benefiting from frequent updates, cloud-based collaboration, and AI-assisted content creation. Microsoft Office also supports cross-platform functionality, enabling users to access apps on Windows, macOS, Android, and iOS devices, ensuring a consistent experience across desktops, laptops, tablets, and smartphones. Additionally, the suite supports integration with third-party applications, add-ins, and macros to automate repetitive tasks, enhance functionality, and streamline professional workflows. Its user-friendly interface, extensive documentation, and active community support make Microsoft Office a preferred choice for academic, corporate, and personal productivity worldwide.",
+  "size": 220,
+  "reviews": 17500,
+  "ratingAvg": 4.7,
+  "downloads": "1B",
+  "ratings": [
+    { "name": "1 star", "count": 1400 },
+    { "name": "2 star", "count": 800 },
+    { "name": "3 star", "count": 1800 },
+    { "name": "4 star", "count": 4500 },
+    { "name": "5 star", "count": 7000 }
+  ]
+},
+{
+  "id": 12,
+  "image": "https://i.ibb.co.com/9HbPgyTY/download-removebg-preview-1.png",
+  "title": "YouTube",
+  "companyName": "Google LLC",
+  "description": "YouTube is the world’s largest and most versatile video-sharing platform, serving as a central hub for entertainment, education, news, live streaming, and content creation. Launched in 2005 and acquired by Google, YouTube allows billions of users worldwide to upload, watch, comment on, share, and subscribe to channels that align with their interests. The platform hosts an extensive variety of content, ranging from music videos, tutorials, movie trailers, vlogs, gaming streams, educational lectures, and professional content, to niche communities exploring art, science, and culture. Users can create personalized playlists, receive recommendations based on their viewing habits, and engage with creators through comments, likes, and shares. YouTube supports monetization for creators through ad revenue, memberships, Super Chats, and merchandise integrations, enabling individuals and organizations to build sustainable careers. The platform’s search and algorithmic recommendation system leverages advanced AI and machine learning to deliver relevant content, helping users discover new videos and creators. YouTube also offers YouTube Premium, an ad-free subscription service with offline playback, background play, and access to YouTube Music. Its accessibility across devices, including smartphones, tablets, smart TVs, and desktops, ensures a seamless viewing experience anywhere, anytime. Features such as live streaming, Shorts, community posts, closed captions, and VR support enrich user engagement and interactivity. Educational institutions, businesses, and independent creators alike use YouTube for marketing, tutorials, webinars, and public outreach. The platform emphasizes community guidelines, copyright enforcement, and content moderation to maintain a safe and productive environment. YouTube’s integration with Google services, cloud storage, analytics tools, and advertising solutions strengthens its ecosystem, making it an indispensable tool for content creation, learning, entertainment, and global communication. Constant updates, innovative features, and a strong focus on accessibility make YouTube a cornerstone of modern digital media, connecting people, cultures, and ideas across the globe.",
+  "size": 150,
+  "reviews": 28500,
+  "ratingAvg": 4.8,
+  "downloads": "10B",
+  "ratings": [
+    { "name": "1 star", "count": 1800 },
+    { "name": "2 star", "count": 1100 },
+    { "name": "3 star", "count": 2200 },
+    { "name": "4 star", "count": 6200 },
+    { "name": "5 star", "count": 17300 }
+  ]
+},
+{
+  "id": 13,
+  "image": "https://i.ibb.co.com/39PqYyfc/download-removebg-preview-2.png",
+  "title": "Google Play",
+  "companyName": "Google LLC",
+  "description": "Google Play is the official app store for Android devices, providing users with a secure and comprehensive platform to discover, download, and manage applications, games, books, movies, and digital content. As the primary distribution channel for Android, Google Play ensures that millions of apps meet strict security standards through Google Play Protect, scanning apps for malware and vulnerabilities before installation. The platform offers personalized recommendations based on user preferences, device compatibility, and usage history, allowing individuals to discover new apps and games tailored to their interests. Developers benefit from Google Play’s global reach, robust analytics, monetization options, and streamlined publishing process, enabling them to reach billions of Android users worldwide. Google Play supports in-app purchases, subscriptions, and advertising tools, helping developers generate revenue while offering value to users. The store is organized into various categories, including productivity, entertainment, education, lifestyle, and more, providing curated content and trending lists to enhance discovery. Users can manage app updates, restore purchases, and sync data across devices with ease. Google Play also integrates with other Google services such as Google Drive, YouTube, and Google Workspace, creating a cohesive digital ecosystem. Security and privacy remain core priorities, with continuous monitoring and frequent updates to protect user data and maintain trust. The platform supports multiple languages, payment methods, and regional content, catering to a global audience. With features like reviews, ratings, beta testing, early access, and family-friendly controls, Google Play ensures an engaging, safe, and customizable experience. Its seamless integration with Android devices, cloud backup, and AI-driven suggestions make Google Play indispensable for discovering digital content and maintaining app ecosystems efficiently. Over the years, Google Play has evolved into a central hub for digital innovation, supporting developers, educators, businesses, and entertainment providers while enhancing the everyday digital lives of users worldwide.",
+  "size": 90,
+  "reviews": 16000,
+  "ratingAvg": 4.5,
+  "downloads": "10B",
+  "ratings": [
+    { "name": "1 star", "count": 1300 },
+    { "name": "2 star", "count": 900 },
+    { "name": "3 star", "count": 2100 },
+    { "name": "4 star", "count": 4200 },
+    { "name": "5 star", "count": 7500 }
+  ]
+},
+{
+  "id": 14,
+  "image": "https://i.ibb.co.com/XfgCL8Zn/Facebook-Logo-2023-removebg-preview.png",
+  "title": "Facebook",
+  "companyName": "Meta Platforms, Inc.",
+  "description": "Facebook is a global social networking platform designed to connect billions of people worldwide, enabling communication, sharing, collaboration, and community building. Since its launch in 2004, Facebook has grown to become a central hub for social interaction, allowing users to create profiles, share photos, videos, status updates, events, and personal milestones. It fosters engagement through features like the News Feed, Stories, Messenger, Groups, Marketplace, and Pages, providing diverse ways for individuals, businesses, creators, and communities to interact. Facebook supports advertising solutions, analytics tools, and audience targeting, empowering businesses to reach specific demographics, promote products, and engage customers effectively. The platform’s Groups and Communities facilitate discussions, knowledge sharing, and interest-based networking, while Pages help organizations and public figures establish an online presence. Facebook prioritizes user safety with privacy settings, content moderation, and reporting mechanisms, ensuring a responsible and secure environment. Integration with other Meta platforms like Instagram, WhatsApp, and Oculus expands connectivity, content sharing, and immersive experiences. Users can explore entertainment, educational content, news, and live events, while also participating in social causes, campaigns, and fundraising initiatives. Facebook continuously innovates with AI-driven content recommendations, augmented reality effects, and interactive features, enhancing the user experience. Accessibility across multiple devices—desktops, mobile phones, tablets, and VR devices—ensures seamless interaction anytime, anywhere. Through its evolving ecosystem, Facebook aims to strengthen human connections, provide avenues for self-expression, enable learning, and facilitate meaningful interactions across cultures and geographies. Its influence on digital communication, social trends, and online communities has established Facebook as one of the most significant and enduring platforms in the modern internet landscape, shaping how people connect, share, and engage globally.",
+  "size": 200,
+  "reviews": 38000,
+  "ratingAvg": 4.4,
+  "downloads": "5B",
+  "ratings": [
+    { "name": "1 star", "count": 3000 },
+    { "name": "2 star", "count": 2000 },
+    { "name": "3 star", "count": 4800 },
+    { "name": "4 star", "count": 10200 },
+    { "name": "5 star", "count": 18000 }
+  ]
+},
+{
+  "id": 15,
+  "image": "https://i.ibb.co/p6R5L25n/download-removebg-preview-3.png",
+  "title": "Twitter",
+  "companyName": "X Corp.",
+  "description": "Twitter is a dynamic social media platform that enables real-time communication, engagement, and information sharing with a global audience. Established in 2006, Twitter allows users to post short-form messages, known as tweets, which can include text, images, videos, links, and polls. The platform is designed for immediacy, trending topics, and live updates, making it a primary source for breaking news, public discourse, entertainment, and professional networking. Users can follow other accounts, participate in conversations, retweet content, and engage through likes and replies, creating a highly interactive ecosystem. Twitter is widely used by individuals, journalists, public figures, organizations, and governments to share insights, opinions, announcements, and updates in real time. Hashtags and trending topics facilitate content discovery and community engagement, while features like Twitter Spaces, Fleets, and Lists enhance user interaction and personalization. Twitter supports advertising campaigns, analytics, and monetization options, allowing businesses and creators to reach audiences effectively. The platform emphasizes security, privacy, and community guidelines to maintain safe and productive interactions. Integration with external tools, websites, and news outlets amplifies content visibility and utility. Accessible on desktops, smartphones, and tablets, Twitter provides instant updates and notifications, helping users stay informed on global events and niche interests alike. Its lightweight, fast interface and API support enable seamless integration with apps and services, making Twitter a critical tool for media, communication, and information dissemination. With continuous innovation, algorithmic content recommendations, and a strong focus on engagement, Twitter fosters connections, conversation, and awareness on topics ranging from personal interests to global events. The platform has significantly influenced public opinion, media landscapes, and digital communication, positioning itself as a vital component of contemporary social interaction, professional networking, and cultural dialogue worldwide.",
+  "size": 120,
+  "reviews": 9400,
+  "ratingAvg": 4.2,
+  "downloads": "1B",
+  "ratings": [
+    { "name": "1 star", "count": 1000 },
+    { "name": "2 star", "count": 900 },
+    { "name": "3 star", "count": 1500 },
+    { "name": "4 star", "count": 2600 },
+    { "name": "5 star", "count": 3400 }
+  ]
+},
+  {
+  "id": 16,
+  "image": "https://i.ibb.co.com/gF7NKfJG/download-removebg-preview-4.png",
+  "title": "Google Drive",
+  "companyName": "Google LLC",
+  "description": "Google Drive is a comprehensive cloud storage service that allows users to securely store files, documents, images, videos, and other digital content in the cloud while enabling seamless access, management, and sharing from any device. Integrated tightly with Google Workspace apps such as Docs, Sheets, Slides, and Forms, Google Drive serves as a centralized platform for productivity and collaboration. Users can upload files of varying formats and sizes, organize them into folders, and take advantage of powerful search capabilities, including AI-powered suggestions and filters, to locate content efficiently. The platform supports real-time collaboration, allowing multiple users to view, comment, and edit documents simultaneously, ensuring smooth teamwork across remote teams, educational environments, and enterprises. Google Drive maintains automatic backup, version history, and robust synchronization across devices, providing users with peace of mind that their files are safe and up to date. With granular access controls, users can set permissions ranging from view-only to full editing rights, share files via links or email, and revoke access at any time. The platform supports integration with third-party apps and extensions, enabling enhanced productivity and workflow automation. Google Drive also includes offline access, mobile apps for Android and iOS, and browser-based interfaces, ensuring users can work seamlessly regardless of connectivity. Security and privacy are central to Google Drive, with encryption for files at rest and in transit, two-factor authentication, and compliance with global standards. Beyond personal use, Google Drive is widely adopted by businesses for team collaboration, document management, cloud backup, and workflow optimization. Its cloud architecture facilitates scalability, efficient storage management, and easy migration, making it suitable for small organizations and large enterprises alike. Through continuous updates, Google Drive incorporates AI-driven features such as Smart Compose, auto-categorization, and predictive file suggestions, enhancing efficiency and reducing repetitive tasks. With an intuitive interface, extensive documentation, and integration with Google’s ecosystem of apps and services, Google Drive has become a cornerstone of modern digital productivity, enabling individuals, teams, and organizations to store, share, and collaborate effortlessly.",
+  "size": 100,
+  "reviews": 13400,
+  "ratingAvg": 4.6,
+  "downloads": "5B",
+  "ratings": [
+    { "name": "1 star", "count": 900 },
+    { "name": "2 star", "count": 700 },
+    { "name": "3 star", "count": 1600 },
+    { "name": "4 star", "count": 3200 },
+    { "name": "5 star", "count": 7000 }
+  ]
+},
+{
+  "id": 17,
+  "image": "https://i.ibb.co.com/dwNqJFWf/zoom-meeting-icon-free-png.webp",
+  "title": "Zoom",
+  "companyName": "Zoom Video Communications, Inc.",
+  "description": "Zoom is a widely used video conferencing and virtual collaboration platform designed to facilitate seamless communication for individuals, businesses, educators, and organizations around the world. It offers high-quality audio and video meetings, screen sharing, chat, webinars, virtual backgrounds, and recording features, enabling participants to engage effectively regardless of their location. Zoom supports meetings of varying sizes, from small team huddles to large-scale webinars with thousands of participants, making it suitable for professional, educational, and social purposes. The platform integrates scheduling tools, calendar apps, and email notifications, simplifying the organization of meetings and ensuring participants stay informed. Zoom also provides breakout rooms, polling, and collaboration tools that enhance interactivity and participant engagement during sessions. Security is a critical focus, with end-to-end encryption, password protection, waiting rooms, and administrative controls to safeguard meetings and data. Zoom supports multiple devices, including desktops, laptops, tablets, and smartphones, allowing users to join meetings on the go or from home or office environments. Its intuitive interface, minimal setup requirements, and cross-platform compatibility have contributed to its rapid adoption globally. For educators, Zoom offers features tailored to virtual classrooms, including attendance tracking, chat moderation, and integration with learning management systems. Businesses rely on Zoom for remote work, client communications, and team collaboration, leveraging screen sharing, whiteboards, and file sharing to maintain productivity. Zoom’s cloud recording and transcription features ensure that important discussions and decisions are captured accurately for future reference. The platform continuously evolves, incorporating AI-driven features like background noise suppression, automated meeting summaries, and smart scheduling, improving user experience and efficiency. With global accessibility, multilingual support, and scalable infrastructure, Zoom has become an essential tool in the modern era of remote work, distance learning, and virtual events, bridging the gap between geographically dispersed teams and individuals while fostering real-time collaboration and effective communication.",
+  "size": 180,
+  "reviews": 8900,
+  "ratingAvg": 4.5,
+  "downloads": "1B",
+  "ratings": [
+    { "name": "1 star", "count": 700 },
+    { "name": "2 star", "count": 600 },
+    { "name": "3 star", "count": 1400 },
+    { "name": "4 star", "count": 2700 },
+    { "name": "5 star", "count": 4500 }
+  ]
+},
+{
+  "id": 18,
+  "image": "https://i.ibb.co/N2HFJ3Jw/download-removebg-preview-5.png",
+  "title": "Discord",
+  "companyName": "Discord Inc.",
+  "description": "Discord is a versatile communication platform created to connect communities, gamers, and teams through text, voice, and video chat. It allows users to create private or public servers where communities can interact, share information, host events, and collaborate efficiently. Each server can be organized into channels, providing structured spaces for specific topics, games, or interests, with moderation tools to manage access, permissions, and behavior. Discord supports real-time voice chat, video calls, screen sharing, and live streaming, enabling dynamic interactions across devices. Users can integrate bots, apps, and third-party services to automate tasks, moderate content, and enhance server functionality. Cross-device synchronization ensures conversations and notifications are accessible across smartphones, tablets, and desktops, keeping users connected at all times. Discord is widely adopted by gaming communities for coordination and live discussions, as well as by professional and creative teams for project collaboration. The platform supports roles and permissions for managing user hierarchies and privileges, enhancing security and organization within servers. With text formatting, emoji reactions, stickers, and multimedia sharing, communication is engaging and interactive. Discord also offers community discovery, direct messaging, and server discovery features, helping users find communities that match their interests. Security, privacy, and moderation are emphasized, including two-factor authentication, audit logs, and content filtering. Additionally, Discord supports educational and social communities, virtual events, and workshops, providing tools to foster learning, collaboration, and networking. Through continuous updates, Discord introduces innovative features such as Stage Channels, Threaded Conversations, and improved voice quality to enhance user experience. Its scalability, robust infrastructure, and user-centric design make Discord a central platform for building communities, connecting people, and enabling collaboration in a digital-first world.",
+  "size": 160,
+  "reviews": 10200,
+  "ratingAvg": 4.7,
+  "downloads": "500M",
+  "ratings": [
+    { "name": "1 star", "count": 800 },
+    { "name": "2 star", "count": 600 },
+    { "name": "3 star", "count": 1400 },
+    { "name": "4 star", "count": 2800 },
+    { "name": "5 star", "count": 4600 }
+  ]
+},
+{
+  "id": 19,
+  "image": "https://i.ibb.co/4g0zmf2G/download-removebg-preview-6.png",
+  "title": "Canva",
+  "companyName": "Canva Pty Ltd",
+  "description": "Canva is an intuitive and versatile graphic design platform that empowers users to create professional-quality designs with ease, regardless of prior design experience. The platform provides a vast library of templates, elements, fonts, photos, videos, and icons, enabling individuals, businesses, educators, and content creators to design presentations, social media posts, marketing materials, infographics, flyers, and more. Canva offers drag-and-drop functionality, AI-powered design suggestions, and customizable layouts, streamlining the creative process and reducing the need for specialized design software. Users can collaborate in real-time on projects, share designs with teams, clients, or audiences, and provide feedback through comments and annotations. Canva supports both web and mobile applications, ensuring access and productivity across devices. Additional features include background removal, photo editing, animation, video creation, branding kits, and printing services, offering an all-in-one solution for visual content creation. Security, cloud-based storage, and project management tools further enhance workflow efficiency. Canva also integrates with popular social media platforms, allowing direct publishing and scheduling, and supports collaboration with external stakeholders for business and educational purposes. AI-driven tools like Magic Resize, text suggestions, and automatic layouts help users create engaging, aesthetically pleasing content quickly. Whether designing for professional marketing campaigns, educational projects, or personal creative pursuits, Canva balances simplicity with powerful functionality. With templates suited for various industries, social platforms, and purposes, Canva ensures that users can maintain brand consistency while exploring creative freedom. The platform fosters creativity, collaboration, and accessibility, making visual design approachable for beginners while offering advanced tools for experienced designers. Through continuous innovation, Canva continues to expand features, integrations, and capabilities, solidifying its role as a leading design platform worldwide.",
+  "size": 170,
+  "reviews": 9800,
+  "ratingAvg": 4.8,
+  "downloads": "100M",
+  "ratings": [
+    { "name": "1 star", "count": 600 },
+    { "name": "2 star", "count": 400 },
+    { "name": "3 star", "count": 1200 },
+    { "name": "4 star", "count": 2600 },
+    { "name": "5 star", "count": 6000 }
+  ]
+},
+{
+  "id": 20,
+  "image": "https://i.ibb.co/fdfhCdjX/download-removebg-preview-8.png",
+  "title": "Reddit",
+  "companyName": "Reddit Inc.",
+  "description": "Reddit is a diverse, community-driven platform that hosts millions of forums, known as subreddits, where users can engage in discussions, share content, and connect over a wide array of topics. From technology, science, and education to humor, hobbies, entertainment, and niche interests, Reddit allows users to participate in meaningful conversations and discover information, news, and insights from peers worldwide. Each subreddit operates under a set of rules and is moderated by volunteers who maintain order, quality, and compliance with platform guidelines. Users can post text, images, videos, links, and polls, while the upvote and downvote system helps prioritize content, surface popular discussions, and foster community engagement. Reddit also provides features such as comment threads, awards, chat rooms, live discussions, and AMAs (Ask Me Anything), creating interactive and dynamic experiences for participants. Users can create accounts to follow favorite communities, personalize their feed, and participate in discussions, contributing to knowledge sharing and entertainment. The platform emphasizes anonymity, freedom of expression, and open dialogue while maintaining policies to ensure safety, moderation, and content quality. Reddit is widely used for learning, networking, entertainment, news aggregation, and social interaction. Its mobile apps, website interface, and desktop support ensure accessibility across devices, enabling continuous engagement. With features like Reddit Premium, customization options, and cross-community participation, users can enhance their experience, support creators, and access additional functionalities. Reddit’s unique combination of community governance, content curation, and social interaction has positioned it as a leading online forum, fostering connection, knowledge exchange, and discussion on virtually any topic imaginable across a global audience.",
+  "size": 140,
+  "reviews": 9200,
+  "ratingAvg": 4.3,
+  "downloads": "500M",
+  "ratings": [
+    { "name": "1 star", "count": 800 },
+    { "name": "2 star", "count": 700 },
+    { "name": "3 star", "count": 1300 },
+    { "name": "4 star", "count": 2700 },
+    { "name": "5 star", "count": 3700 }
+  ]
+}
+
+]

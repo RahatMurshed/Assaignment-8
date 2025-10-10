@@ -23,7 +23,7 @@ export default function Footer() {
       
       </div>
         <div className="mt-4 md:mt-6 text-sm text-gray-400 text-center">
-          &copy; 2025 MyCompany. All rights reserved.
+          &copy; 2025 Hero.IO, All rights reserved.
         </div>
     </footer>
   );

@@ -1,5 +1,6 @@
 import React from 'react';
 import AppCard from '../AppCard/AppCard';
+import { Link } from 'react-router';
 
 const TrendingApps = ({data}) => {
     return (
@@ -14,6 +15,10 @@ const TrendingApps = ({data}) => {
           }
                 
             </div>
+            <Link to = "/apps">
+            <button className="btn border-none text-white bg-gradient-to-r from-[#7C3AED] to-[#4F46E5] hover:opacity-90 mt-10 py-5 px-15">Show All</button>
+            </Link>
+            
         </div>
     );
 };

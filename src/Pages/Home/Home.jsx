@@ -9,9 +9,9 @@ const Home = () => {
     return (
         <div>
             <Banner></Banner>
-            <Suspense fallback = {<span className="loading loading-ring loading-xl"></span>}>
-                <TrendingApps data = {data}></TrendingApps>
-            </Suspense>
+           
+            <TrendingApps data = {data}></TrendingApps>
+           
         </div>
     );
 };
