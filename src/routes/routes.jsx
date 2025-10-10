@@ -36,7 +36,7 @@ export const router = createBrowserRouter([
           
           loader:() => fetch('/appData2.json'),
           Component: AppADetails,
-          errorElement: <h1>jietbnjtbngj</h1>
+        
           
         },
         

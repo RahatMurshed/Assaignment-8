@@ -1,14 +1,23 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { FaDownload } from "react-icons/fa";
 import { FaStar } from "react-icons/fa";
 import { MdRateReview } from "react-icons/md";
 import RatingChart from '../RatingChart/RatingChart';
+import AppNotFound from '../AppNotFound/AppNotFound';
 
 
 
 const AppDetailsDesign = ({ app }) => {
   const { title, ratingAvg, image, downloads,description, reviews, size, companyName, ratings } = app;
   console.log(app);
+  const [install, setInstall] = useState(false)
+
+  const handleInstallBtn = ()=>{
+    setInstall(true);
+    localStorage.setItem('installed', true);
+    
+
+  }
   
   return (
     <div className='max-w-[93.75rem]  mx-auto my-12 p-4'>
@@ -46,7 +55,7 @@ const AppDetailsDesign = ({ app }) => {
           </div>
 
         </div>
-        <button className='mt-6 btn bg-[#00D390] text-white text-lg rounded-lg'>Install Now ({size} MB)</button>
+        <button onClick={handleInstallBtn} className='mt-6 btn bg-[#00D390] text-white text-lg rounded-lg'>{install? 'Installed':`Install Now (${size} MB)`}</button>
       </div>
         </div>
 
@@ -61,6 +70,7 @@ const AppDetailsDesign = ({ app }) => {
           <h1 className='font-semibold text-4xl mb-5'>Description</h1>
           <p className='text-xl font-600 text-gray-600'>{description}</p>
         </div>
+      
     </div>
   );
 };
