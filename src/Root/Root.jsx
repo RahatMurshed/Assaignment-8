@@ -4,7 +4,7 @@ import { Outlet } from 'react-router';
 import Home from '../Pages/Home/Home';
 import Footer from '../Components/Footer/Footer';
 import Apps from '../Pages/Apps/Apps';
-
+ import { ToastContainer } from 'react-toastify';
 
 const Root = () => {
     
@@ -20,7 +20,7 @@ const Root = () => {
            
            
             <Footer></Footer>
-            
+            <ToastContainer></ToastContainer>
         </div>
     );
 };

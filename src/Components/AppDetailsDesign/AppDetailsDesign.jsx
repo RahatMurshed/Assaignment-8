@@ -1,9 +1,10 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { FaDownload } from "react-icons/fa";
 import { FaStar } from "react-icons/fa";
 import { MdRateReview } from "react-icons/md";
 import RatingChart from '../RatingChart/RatingChart';
-import AppNotFound from '../AppNotFound/AppNotFound';
+import { toast } from 'react-toastify';
+
 
 
 
@@ -11,12 +12,14 @@ const AppDetailsDesign = ({ app }) => {
   const { title, ratingAvg, image, downloads,description, reviews, size, companyName, ratings } = app;
   console.log(app);
   const [install, setInstall] = useState(false)
+  const [isDisabled, setIsDisabled] = useState(false);
+
 
   const handleInstallBtn = ()=>{
     setInstall(true);
-    localStorage.setItem('installed', true);
-    
-
+    setIsDisabled(true);
+     toast(`${title} is installed successfully`)
+ 
   }
   
   return (
@@ -55,7 +58,7 @@ const AppDetailsDesign = ({ app }) => {
           </div>
 
         </div>
-        <button onClick={handleInstallBtn} className='mt-6 btn bg-[#00D390] text-white text-lg rounded-lg'>{install? 'Installed':`Install Now (${size} MB)`}</button>
+        <button disabled = {isDisabled} onClick={()=>{handleInstallBtn()}} className='mt-6 btn bg-[#00D390] text-white text-lg rounded-lg'>{install? 'Installed':`Install Now (${size} MB)`}</button>
       </div>
         </div>
 
